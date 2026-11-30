@@ -48,12 +48,12 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 4 | 0 | 0 | 5 |
-| last60d | 2026-09-30 | 0 | 10 | 4 | 0 | 0 | 13 |
-| 90d | 2026-08-31 | 2 | 18 | 4 | 0 | 0 | 18 |
-| last180d | 2026-06-02 | 3 | 68 | 7 | 1 | 0 | 185 |
-| 360d | 2025-12-04 | 7 | 158 | 7 | 7 | 2 | 479 |
-| last720d | 2024-12-09 | 18 | 217 | 7 | 18 | 10 | 632 |
+| 30d | 2026-10-31 | 0 | 4 | 4 | 0 | 0 | 5 |
+| last60d | 2026-10-01 | 0 | 10 | 4 | 0 | 0 | 13 |
+| 90d | 2026-09-01 | 2 | 18 | 4 | 0 | 0 | 18 |
+| last180d | 2026-06-03 | 3 | 68 | 7 | 1 | 0 | 185 |
+| 360d | 2025-12-05 | 7 | 158 | 7 | 7 | 2 | 479 |
+| last720d | 2024-12-10 | 18 | 217 | 7 | 18 | 10 | 632 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:25:26Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:39:17Z._
