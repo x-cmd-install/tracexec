@@ -33,27 +33,27 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-09-06)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 447 · **Forks**: 8 · **Open issues**: 58 · **Contributors**: 5
+- **Stars**: 448 · **Forks**: 8 · **Open issues**: 58 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 236 · **Open PRs**: 7 · **Closed issues**: 39 · **Open issues**: 19 · **Commits**: 1461
+- **Releases**: 63 · **Merged PRs**: 237 · **Open PRs**: 7 · **Closed issues**: 39 · **Open issues**: 19 · **Commits**: 1462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-01 | 0 | 10 | 4 | 0 | 0 | 13 |
-| 90d | 2026-09-01 | 2 | 18 | 4 | 0 | 0 | 18 |
-| last180d | 2026-06-03 | 3 | 68 | 7 | 1 | 0 | 185 |
-| 360d | 2025-12-05 | 7 | 158 | 7 | 7 | 2 | 479 |
-| last720d | 2024-12-10 | 18 | 217 | 7 | 18 | 10 | 632 |
+| 30d | 2026-11-01 | 0 | 5 | 4 | 0 | 0 | 6 |
+| last60d | 2026-10-02 | 0 | 11 | 4 | 0 | 0 | 14 |
+| 90d | 2026-09-02 | 2 | 19 | 4 | 0 | 0 | 19 |
+| last180d | 2026-06-04 | 3 | 69 | 7 | 1 | 0 | 186 |
+| 360d | 2025-12-06 | 7 | 159 | 7 | 7 | 2 | 480 |
+| last720d | 2024-12-11 | 18 | 218 | 7 | 18 | 10 | 631 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:39:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:09:26Z._
