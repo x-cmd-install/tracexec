@@ -116,14 +116,3 @@
     - mail@nh2.me
   licenses:
     - GPL-2.0-or-later
-- repo: parabola
-  subrepo: extra
-  srcname: tracexec
-  binname: tracexec
-  visiblename: tracexec
-  version: 1.0.0
-  origversion: 1.0.0-2
-  status: newest
-  summary: A small utility for tracing execve{,at} and pre-exec behavior
-  licenses:
-    - GPL-2.0-or-later
