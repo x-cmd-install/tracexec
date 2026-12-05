@@ -38,7 +38,7 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 447 · **Forks**: 8 · **Open issues**: 58 · **Contributors**: 5
+- **Stars**: 448 · **Forks**: 8 · **Open issues**: 58 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 4 | 4 | 0 | 0 | 6 |
-| last60d | 2026-10-05 | 0 | 10 | 4 | 0 | 0 | 14 |
-| 90d | 2026-09-05 | 2 | 19 | 4 | 0 | 0 | 19 |
-| last180d | 2026-06-07 | 3 | 69 | 7 | 1 | 0 | 186 |
-| 360d | 2025-12-09 | 7 | 159 | 7 | 7 | 2 | 480 |
-| last720d | 2024-12-14 | 18 | 218 | 7 | 18 | 9 | 631 |
+| 30d | 2026-11-05 | 0 | 4 | 4 | 0 | 0 | 6 |
+| last60d | 2026-10-06 | 0 | 10 | 4 | 0 | 0 | 14 |
+| 90d | 2026-09-06 | 2 | 15 | 4 | 0 | 0 | 19 |
+| last180d | 2026-06-08 | 3 | 66 | 7 | 1 | 0 | 186 |
+| 360d | 2025-12-10 | 7 | 159 | 7 | 7 | 2 | 480 |
+| last720d | 2024-12-15 | 18 | 218 | 7 | 18 | 9 | 631 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:22:31Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:37:30Z._
