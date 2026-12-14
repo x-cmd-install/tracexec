@@ -1,36 +1,3 @@
-- repo: arch
-  subrepo: extra
-  srcname: tracexec
-  binname: tracexec
-  visiblename: tracexec
-  version: 1.0.0
-  origversion: 1.0.0-2
-  status: newest
-  summary: A small utility for tracing execve{,at} and pre-exec behavior
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tracexec
-  binname: tracexec
-  visiblename: tracexec
-  version: 1.0.0
-  origversion: 1.0.0-2
-  status: newest
-  summary: A small utility for tracing execve{,at} and pre-exec behavior
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: tracexec
-  binname: tracexec
-  visiblename: tracexec
-  version: 1.0.0
-  origversion: 1.0.0-2
-  status: newest
-  summary: A small utility for tracing execve{,at} and pre-exec behavior
-  licenses:
-    - GPL-2.0-or-later
 - repo: manjaro_unstable
   subrepo: extra
   srcname: tracexec
@@ -103,6 +70,19 @@
     - mail@nh2.me
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: tracexec
+  visiblename: tracexec
+  version: 1.0.0
+  origversion: null
+  status: newest
+  summary: Small utility for tracing execve{,at} and pre-exec behavior
+  maintainers:
+    - fpletz@fnordicwalking.de
+    - rsworktech@outlook.com
+    - mail@nh2.me
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_unstable
   srcname: tracexec
   visiblename: tracexec
@@ -114,5 +94,38 @@
     - fpletz@fnordicwalking.de
     - rsworktech@outlook.com
     - mail@nh2.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: tracexec
+  binname: tracexec
+  visiblename: tracexec
+  version: 1.0.0
+  origversion: 1.0.0-2
+  status: newest
+  summary: A small utility for tracing execve{,at} and pre-exec behavior
+  licenses:
+    - GPL-2.0-or-later
+- repo: arch
+  subrepo: extra
+  srcname: tracexec
+  binname: tracexec
+  visiblename: tracexec
+  version: 1.0.0
+  origversion: 1.0.0-2
+  status: newest
+  summary: A small utility for tracing execve{,at} and pre-exec behavior
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tracexec
+  binname: tracexec
+  visiblename: tracexec
+  version: 1.0.0
+  origversion: 1.0.0-2
+  status: newest
+  summary: A small utility for tracing execve{,at} and pre-exec behavior
   licenses:
     - GPL-2.0-or-later
