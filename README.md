@@ -48,12 +48,12 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 4 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-14 | 0 | 8 | 5 | 0 | 0 | 9 |
-| 90d | 2026-09-14 | 0 | 15 | 5 | 0 | 0 | 18 |
-| last180d | 2026-06-16 | 3 | 58 | 8 | 1 | 0 | 160 |
-| 360d | 2025-12-18 | 7 | 159 | 8 | 7 | 2 | 473 |
-| last720d | 2024-12-23 | 18 | 219 | 8 | 18 | 9 | 632 |
+| 30d | 2026-11-14 | 0 | 4 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-15 | 0 | 8 | 5 | 0 | 0 | 9 |
+| 90d | 2026-09-15 | 0 | 15 | 5 | 0 | 0 | 18 |
+| last180d | 2026-06-17 | 3 | 57 | 8 | 1 | 0 | 160 |
+| 360d | 2025-12-19 | 7 | 159 | 8 | 7 | 2 | 473 |
+| last720d | 2024-12-24 | 18 | 219 | 8 | 18 | 9 | 632 |
 
 ## Release assets
 
@@ -66,6 +66,15 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 | [tracexec-x86_64-unknown-linux-gnu-static.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu-static.tar.gz) | 4.0 MiB | `native/linux/x64/glibc` |
 | [tracexec-x86_64-unknown-linux-gnu.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/tracexec). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.0.0` | ✅ latest |
+| Nix unstable | `1.0.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tracexec` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +84,4 @@ Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:24:22Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:12:38Z._
