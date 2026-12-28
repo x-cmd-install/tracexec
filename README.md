@@ -14,14 +14,14 @@ x install tracexec
 
 ## Code insight
 
-Total: **404,777** lines of code across **434** files in the top 5 languages.
+Total: **404,767** lines of code across **434** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 335,086 | 65 | 43,383 | 11 |
 | Rust | 36,590 | 1,246 | 3,407 | 116 |
 | Protobuf | 28,549 | 13,374 | 5,039 | 296 |
-| Nix | 1,672 | 178 | 142 | 8 |
+| Nix | 1,662 | 178 | 142 | 8 |
 | C | 1,281 | 192 | 104 | 3 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-09-06)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-27
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **404,777** lines of code across **434** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 239 · **Open PRs**: 9 · **Closed issues**: 39 · **Open issues**: 19 · **Commits**: 1464
+- **Releases**: 63 · **Merged PRs**: 240 · **Open PRs**: 8 · **Closed issues**: 39 · **Open issues**: 19 · **Commits**: 1465
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 3 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-28 | 0 | 7 | 6 | 0 | 0 | 8 |
-| 90d | 2026-09-28 | 0 | 13 | 6 | 0 | 0 | 17 |
-| last180d | 2026-06-30 | 3 | 51 | 8 | 0 | 0 | 129 |
-| 360d | 2026-01-01 | 7 | 158 | 9 | 6 | 2 | 431 |
-| last720d | 2025-01-06 | 18 | 215 | 9 | 16 | 9 | 624 |
+| 30d | 2026-11-28 | 0 | 4 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-29 | 0 | 8 | 5 | 0 | 0 | 9 |
+| 90d | 2026-09-29 | 0 | 14 | 5 | 0 | 0 | 18 |
+| last180d | 2026-07-01 | 3 | 52 | 7 | 0 | 0 | 130 |
+| 360d | 2026-01-02 | 7 | 159 | 8 | 6 | 2 | 432 |
+| last720d | 2025-01-07 | 18 | 215 | 8 | 16 | 9 | 618 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tracexec lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:36:10Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:12:32Z._
