@@ -42,18 +42,18 @@ x install tracexec
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 240 · **开放 PR**: 8 · **已关闭 issue**: 39 · **开放 issue**: 19 · **提交数**: 1465
+- **发布数**: 63 · **已合并 PR**: 240 · **开放 PR**: 9 · **已关闭 issue**: 39 · **开放 issue**: 19 · **提交数**: 1465
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 4 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-29 | 0 | 8 | 5 | 0 | 0 | 9 |
-| 90d | 2026-09-29 | 0 | 14 | 5 | 0 | 0 | 18 |
-| last180d | 2026-07-01 | 3 | 52 | 7 | 0 | 0 | 130 |
-| 360d | 2026-01-02 | 7 | 159 | 8 | 6 | 2 | 432 |
-| last720d | 2025-01-07 | 18 | 215 | 8 | 16 | 9 | 618 |
+| 30d | 2026-11-29 | 0 | 4 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-30 | 0 | 8 | 6 | 0 | 0 | 9 |
+| 90d | 2026-09-30 | 0 | 14 | 6 | 0 | 0 | 18 |
+| last180d | 2026-07-02 | 3 | 52 | 8 | 0 | 0 | 130 |
+| 360d | 2026-01-03 | 7 | 159 | 9 | 6 | 2 | 432 |
+| last720d | 2025-01-08 | 18 | 215 | 9 | 16 | 9 | 617 |
 
 ## Release 资产
 
@@ -66,6 +66,15 @@ x install tracexec
 | [tracexec-x86_64-unknown-linux-gnu-static.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu-static.tar.gz) | 4.0 MiB | `native/linux/x64/glibc` |
 | [tracexec-x86_64-unknown-linux-gnu.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/x64/glibc` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tracexec) 上共有 **11** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.0.0` | ✅ latest |
+| Nix unstable | `1.0.0` | ✅ latest |
+
 ## 改进这些数据
 
 tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tracexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +84,4 @@ tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:12:32Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:10:21Z._
