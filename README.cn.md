@@ -14,14 +14,14 @@ x install tracexec
 
 ## 代码洞察
 
-合计: **404,767** 行代码（覆盖前 5 种语言、共 **434** 个文件）。
+合计: **404,860** 行代码（覆盖前 5 种语言、共 **434** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | CHeader | 335,086 | 65 | 43,383 | 11 |
-| Rust | 36,590 | 1,246 | 3,407 | 116 |
+| Rust | 36,675 | 1,247 | 3,412 | 116 |
 | Protobuf | 28,549 | 13,374 | 5,039 | 296 |
-| Nix | 1,662 | 178 | 142 | 8 |
+| Nix | 1,671 | 185 | 138 | 8 |
 | C | 1,281 | 192 | 104 | 3 |
 
 ## 源代码
@@ -33,27 +33,27 @@ x install tracexec
 ## 发布
 
 - **最新版本**: `v1.0.0` (2026-09-06)
-- **最近提交**: 2026-12-27
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 450 · **Fork**: 7 · **开放 issue**: 58 · **贡献者**: 5
+- **Star**: 451 · **Fork**: 7 · **开放 issue**: 58 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 240 · **开放 PR**: 9 · **已关闭 issue**: 39 · **开放 issue**: 19 · **提交数**: 1465
+- **发布数**: 63 · **已合并 PR**: 242 · **开放 PR**: 8 · **已关闭 issue**: 39 · **开放 issue**: 19 · **提交数**: 1476
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-30 | 0 | 8 | 6 | 0 | 0 | 9 |
-| 90d | 2026-09-30 | 0 | 14 | 6 | 0 | 0 | 18 |
-| last180d | 2026-07-02 | 3 | 52 | 8 | 0 | 0 | 130 |
-| 360d | 2026-01-03 | 7 | 159 | 9 | 6 | 2 | 432 |
-| last720d | 2025-01-08 | 18 | 215 | 9 | 16 | 9 | 617 |
+| 30d | 2026-11-30 | 0 | 5 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-31 | 0 | 10 | 5 | 0 | 0 | 20 |
+| 90d | 2026-10-01 | 0 | 16 | 5 | 0 | 0 | 29 |
+| last180d | 2026-07-03 | 3 | 54 | 7 | 0 | 0 | 141 |
+| 360d | 2026-01-04 | 7 | 161 | 8 | 6 | 2 | 443 |
+| last720d | 2025-01-09 | 18 | 217 | 8 | 16 | 9 | 628 |
 
 ## Release 资产
 
@@ -66,15 +66,6 @@ x install tracexec
 | [tracexec-x86_64-unknown-linux-gnu-static.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu-static.tar.gz) | 4.0 MiB | `native/linux/x64/glibc` |
 | [tracexec-x86_64-unknown-linux-gnu.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/x64/glibc` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tracexec) 上共有 **11** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.0.0` | ✅ latest |
-| Nix unstable | `1.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tracexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +75,4 @@ tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:10:21Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:10:46Z._
