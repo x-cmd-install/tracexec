@@ -48,12 +48,12 @@ x install tracexec
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 6 | 0 | 0 | 0 | 15 |
-| last60d | 2026-11-02 | 0 | 10 | 4 | 0 | 0 | 22 |
-| 90d | 2026-10-03 | 0 | 17 | 4 | 0 | 0 | 31 |
-| last180d | 2026-07-05 | 3 | 55 | 6 | 0 | 0 | 143 |
-| 360d | 2026-01-06 | 7 | 160 | 7 | 6 | 2 | 445 |
-| last720d | 2025-01-11 | 17 | 216 | 7 | 16 | 8 | 626 |
+| 30d | 2026-12-03 | 0 | 6 | 0 | 0 | 0 | 15 |
+| last60d | 2026-11-03 | 0 | 10 | 4 | 0 | 0 | 22 |
+| 90d | 2026-10-04 | 0 | 17 | 4 | 0 | 0 | 31 |
+| last180d | 2026-07-06 | 3 | 54 | 6 | 0 | 0 | 143 |
+| 360d | 2026-01-07 | 7 | 160 | 7 | 6 | 2 | 445 |
+| last720d | 2025-01-12 | 17 | 216 | 7 | 16 | 8 | 617 |
 
 ## Release 资产
 
@@ -66,15 +66,6 @@ x install tracexec
 | [tracexec-x86_64-unknown-linux-gnu-static.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu-static.tar.gz) | 4.0 MiB | `native/linux/x64/glibc` |
 | [tracexec-x86_64-unknown-linux-gnu.tar.gz](https://github.com/kxxt/tracexec/releases/download/v1.0.0/tracexec-x86_64-unknown-linux-gnu.tar.gz) | 3.3 MiB | `native/linux/x64/glibc` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tracexec) 上共有 **11** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.0.0` | ✅ latest |
-| Nix unstable | `1.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tracexec` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +75,4 @@ tracexec 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:43:31Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:06:39Z._
